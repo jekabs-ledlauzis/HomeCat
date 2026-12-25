@@ -1,0 +1,5 @@
+MODULE kinds
+    IMPLICIT NONE
+    INTEGER,  PARAMETER :: dp = KIND(1.0D0)
+    REAL(dp), PARAMETER :: PI = 4.0_dp*ATAN(1.0_dp)
+END MODULE kinds
